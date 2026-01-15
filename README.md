@@ -1,2 +1,2 @@
 # ai-sprint
-Repo per progetto sprint AI
+10-day AI intensive sprint notes and code.
